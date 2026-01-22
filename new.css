@@ -1,0 +1,27 @@
+@media {max-width: 600px}(min-width: 300px;)
+#spade{
+    width: 180px;
+    text-align: center;
+}
+#Fun{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 14px;
+}
+.shape{
+margin:auto;
+display: flex;
+text-align: center;
+}
+.cards{
+    float: right;
+    display: flex;
+    border: 1px solid forestgreen;
+    text-align: center;
+    padding-top: 60px;
+    margin:10px 150px;
+    border: 10px solid saddlebrown;
+}
+#imaage{
+    width: 200px;
+    height: 300px;
+}

@@ -1,0 +1,30 @@
+p {
+    font-size: larger;
+}
+#first{
+    font-size: 50x}
+    v1{
+        background-color: aquamarine;
+    }
+    a:link {
+        color: aqua;
+
+    } 
+    a:visited{
+        color: blanchedalmond;
+    }
+    a:active{
+        color:black;
+    }
+    button:disabled{
+        color: rgb(109, 49, 7);border: 70px;
+    }
+button:hover{
+    color: rgb(170, 80, 80);
+}
+first::first-letter{
+    color: blanchedalmond;
+}
+label{
+    margin-top: 10px;
+}
